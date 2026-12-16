@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find driveway &amp; paving installers across the UK</title>
+<meta name="description" content="Search and filter driveway and paving installers by service, region and rating.">
+<link rel="canonical" href="search.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main" class="wrap">
+  <div class="layout">
+    <form id="filters" class="card filters" role="search" aria-label="Filter installers">
+      <h2>Filters</h2>
+      <div class="field"><label for="q">Search</label><input id="q" name="q" type="search" placeholder="Town, postcode, company"></div>
+      <div class="field"><label for="service">Service</label><select id="service" name="service"></select></div>
+      <div class="field"><label for="region">Region</label><select id="region" name="region"></select></div>
+      <div class="field"><label for="minRating">Minimum rating</label>
+        <select id="minRating" name="minRating">
+          <option value="">Any</option><option value="4">4 stars and up</option><option value="4.5">4.5 stars and up</option>
+        </select></div>
+      <div class="field"><label for="sort">Sort by</label>
+        <select id="sort" name="sort">
+          <option value="featured">Featured</option><option value="rating">Highest rated</option>
+          <option value="reviews">Most reviews</option><option value="name">Name A-Z</option>
+        </select></div>
+      <div class="checks" style="grid-template-columns:1fr">
+        <label><input type="checkbox" name="verified"> Verified only</label>
+        <label><input type="checkbox" name="saved"> My shortlist only</label>
+      </div>
+      <p style="margin-top:14px"><button class="btn" type="submit">Search</button> <button class="btn ghost" type="button" id="reset">Reset</button></p>
+    </form>
+    <section aria-live="polite">
+      <div class="results-head"><h1 style="font-size:1.4rem;margin:0" id="count">Loading...</h1></div>
+      <div class="grid" id="results"></div>
+      <div class="pager" id="pager"></div>
+    </section>
+  </div>
+</main>
+<div id="site-footer"></div>
+<noscript><p class="wrap notice warn">This directory needs JavaScript to search and display listings.</p></noscript>
+<script src="js/config.js" defer></script>
+<script src="js/lib.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/search.js" defer></script>
+</body>
+</html>

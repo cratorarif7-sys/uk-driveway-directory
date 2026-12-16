@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK Driveway &amp; Paving Directory | Find local installers</title>
+<meta name="description" content="Search driveway and paving installers across the UK. Compare block paving, tarmac, resin and patio specialists and request free quotes.">
+<link rel="canonical" href="index.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:title" content="UK Driveway & Paving Directory">
+<meta property="og:description" content="Find and compare local driveway and paving installers across the UK.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Find a trusted driveway &amp; paving installer</h1>
+      <p>Compare <span id="stat-count">48</span> local specialists for block paving, tarmac, resin, concrete and patios. Free to search, no sign-up.</p>
+      <form class="search-bar" action="search.html" method="get" role="search">
+        <input name="q" type="search" placeholder="Town, postcode or company" aria-label="Search by town, postcode or company">
+        <select name="service" id="f-service" aria-label="Service"></select>
+        <select name="region" id="f-region" aria-label="Region"></select>
+        <button class="btn accent" type="submit">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="block wrap">
+    <h2>Popular services</h2>
+    <div class="grid" id="svc-tiles"></div>
+  </section>
+
+  <section class="block wrap">
+    <h2>Featured installers</h2>
+    <div class="grid" id="featured" aria-live="polite"><p class="muted">Loading...</p></div>
+    <p><a class="btn ghost" href="search.html">See all installers</a></p>
+  </section>
+
+  <section class="block wrap">
+    <h2>Browse by region</h2>
+    <div class="grid" id="region-tiles"></div>
+  </section>
+
+  <section class="block wrap">
+    <div class="card">
+      <h2>Run a paving business?</h2>
+      <p>Get your company in front of homeowners searching for installers in your area.</p>
+      <a class="btn accent" href="add-business.html">List your business</a>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<noscript><p class="wrap notice warn">This directory needs JavaScript to search and display listings.</p></noscript>
+<script src="js/config.js" defer></script>
+<script src="js/lib.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/home.js" defer></script>
+</body>
+</html>

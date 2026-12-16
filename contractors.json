@@ -1,0 +1,2405 @@
+[
+  {
+    "id": "riverside-driveway-co-london",
+    "name": "Riverside Driveway Co",
+    "city": "London",
+    "region": "London",
+    "postcode": "SW1A 5HC",
+    "phone": "07700 900652",
+    "email": "enquiries+riverside-driveway-co-london@example.com",
+    "website": "https://www.example.com/riverside-driveway-co-london",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Resin Bonded",
+      "Resin Bound",
+      "Block Paving"
+    ],
+    "areas": [
+      "London",
+      "London South",
+      "Oxford"
+    ],
+    "established": 2014,
+    "rating": 4.7,
+    "reviewCount": 98,
+    "reviews": [
+      {
+        "author": "A. Patel",
+        "rating": 5,
+        "date": "2026-11-05",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-01-05",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-04-05",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": false,
+    "featured": true,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.5096,
+    "lng": -0.1214
+  },
+  {
+    "id": "beacon-hardscapes-croydon",
+    "name": "Beacon Hardscapes",
+    "city": "Croydon",
+    "region": "London",
+    "postcode": "CR0 4GI",
+    "phone": "07700 900545",
+    "email": "enquiries+beacon-hardscapes-croydon@example.com",
+    "website": "https://www.example.com/beacon-hardscapes-croydon",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Patios & Paving",
+      "Gravel Driveways",
+      "Dropped Kerbs"
+    ],
+    "areas": [
+      "Croydon",
+      "Croydon South",
+      "Chelmsford"
+    ],
+    "established": 1995,
+    "rating": 0,
+    "reviewCount": 0,
+    "reviews": [],
+    "verified": true,
+    "featured": true,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.3751,
+    "lng": -0.1017
+  },
+  {
+    "id": "heritage-paving-brighton",
+    "name": "Heritage Paving",
+    "city": "Brighton",
+    "region": "South East",
+    "postcode": "BN1 9YA",
+    "phone": "07700 900554",
+    "email": "enquiries+heritage-paving-brighton@example.com",
+    "website": "https://www.example.com/heritage-paving-brighton",
+    "description": "Family-run team delivering durable, well-drained driveways with a clear written quote and a workmanship guarantee.",
+    "services": [
+      "Patios & Paving",
+      "Resin Bound",
+      "Concrete Driveways"
+    ],
+    "areas": [
+      "Brighton",
+      "Brighton Surrounding Villages",
+      "Croydon"
+    ],
+    "established": 2012,
+    "rating": 4.3,
+    "reviewCount": 39,
+    "reviews": [
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-07-10",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-10-02",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-05-07",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": true,
+    "featured": true,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 50.8196,
+    "lng": -0.1519
+  },
+  {
+    "id": "elite-groundworks-southampton",
+    "name": "Elite Groundworks",
+    "city": "Southampton",
+    "region": "South East",
+    "postcode": "SO14 2HR",
+    "phone": "07700 900930",
+    "email": "enquiries+elite-groundworks-southampton@example.com",
+    "website": "https://www.example.com/elite-groundworks-southampton",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Patios & Paving",
+      "Cleaning & Sealing",
+      "Dropped Kerbs",
+      "Gravel Driveways",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Southampton",
+      "Southampton East",
+      "Brighton"
+    ],
+    "established": 2008,
+    "rating": 3.8,
+    "reviewCount": 130,
+    "reviews": [
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-06-07",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-03-12",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-05-07",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": true,
+    "featured": true,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 50.8978,
+    "lng": -1.391
+  },
+  {
+    "id": "stonegate-driveways-reading",
+    "name": "Stonegate Driveways",
+    "city": "Reading",
+    "region": "South East",
+    "postcode": "RG1 7XM",
+    "phone": "07700 900497",
+    "email": "enquiries+stonegate-driveways-reading@example.com",
+    "website": "https://www.example.com/stonegate-driveways-reading",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Resin Bound",
+      "Patios & Paving",
+      "Block Paving",
+      "Dropped Kerbs",
+      "Drainage (SuDS)"
+    ],
+    "areas": [
+      "Reading",
+      "Reading West",
+      "Exeter"
+    ],
+    "established": 1997,
+    "rating": 4.3,
+    "reviewCount": 99,
+    "reviews": [
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-03-05",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-01-10",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 5,
+        "date": "2026-08-06",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": false,
+    "featured": true,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.4587,
+    "lng": -0.9646
+  },
+  {
+    "id": "summit-surfacing-oxford",
+    "name": "Summit Surfacing",
+    "city": "Oxford",
+    "region": "South East",
+    "postcode": "OX1 7GK",
+    "phone": "07700 900917",
+    "email": "enquiries+summit-surfacing-oxford@example.com",
+    "website": "https://www.example.com/summit-surfacing-oxford",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Resin Bonded",
+      "Tarmac Driveways",
+      "Patios & Paving"
+    ],
+    "areas": [
+      "Oxford",
+      "Oxford West",
+      "Sheffield"
+    ],
+    "established": 2009,
+    "rating": 3.9,
+    "reviewCount": 10,
+    "reviews": [
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-11-02",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 5,
+        "date": "2026-10-28",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-04-28",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": true,
+    "featured": true,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.7463,
+    "lng": -1.2698
+  },
+  {
+    "id": "crown-paving-and-drives-bristol",
+    "name": "Crown Paving & Drives",
+    "city": "Bristol",
+    "region": "South West",
+    "postcode": "BS1 1TC",
+    "phone": "07700 900447",
+    "email": "enquiries+crown-paving-and-drives-bristo@example.com",
+    "website": "https://www.example.com/crown-paving-and-drives-bristol",
+    "description": "Experienced surfacing contractors handling domestic projects of every size, with free on-site measuring and fixed prices.",
+    "services": [
+      "Porcelain Paving",
+      "Dropped Kerbs",
+      "Tarmac Driveways",
+      "Imprinted Concrete",
+      "Drainage (SuDS)"
+    ],
+    "areas": [
+      "Bristol",
+      "Bristol North",
+      "Leicester"
+    ],
+    "established": 1995,
+    "rating": 4.1,
+    "reviewCount": 50,
+    "reviews": [
+      {
+        "author": "H. Singh",
+        "rating": 5,
+        "date": "2026-08-26",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-06-12",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-08-15",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.474,
+    "lng": -2.5891
+  },
+  {
+    "id": "beacon-hardscapes-exeter",
+    "name": "Beacon Hardscapes",
+    "city": "Exeter",
+    "region": "South West",
+    "postcode": "EX1 2IN",
+    "phone": "07700 900463",
+    "email": "enquiries+beacon-hardscapes-exeter@example.com",
+    "website": "https://www.example.com/beacon-hardscapes-exeter",
+    "description": "Experienced surfacing contractors handling domestic projects of every size, with free on-site measuring and fixed prices.",
+    "services": [
+      "Dropped Kerbs",
+      "Block Paving",
+      "Resin Bound",
+      "Drainage (SuDS)",
+      "Imprinted Concrete",
+      "Concrete Driveways"
+    ],
+    "areas": [
+      "Exeter",
+      "Exeter East",
+      "Southampton"
+    ],
+    "established": 1996,
+    "rating": 4.4,
+    "reviewCount": 127,
+    "reviews": [
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-11-22",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-03-01",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-04-04",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 50.7045,
+    "lng": -3.5541
+  },
+  {
+    "id": "summit-driveway-co-plymouth",
+    "name": "Summit Driveway Co",
+    "city": "Plymouth",
+    "region": "South West",
+    "postcode": "PL1 1ZC",
+    "phone": "07700 900589",
+    "email": "enquiries+summit-driveway-co-plymouth@example.com",
+    "website": "https://www.example.com/summit-driveway-co-plymouth",
+    "description": "Experienced surfacing contractors handling domestic projects of every size, with free on-site measuring and fixed prices.",
+    "services": [
+      "Resin Bonded",
+      "Gravel Driveways",
+      "Patios & Paving"
+    ],
+    "areas": [
+      "Plymouth",
+      "Plymouth North",
+      "Sheffield"
+    ],
+    "established": 2004,
+    "rating": 4.5,
+    "reviewCount": 73,
+    "reviews": [
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-03-01",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-11-28",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-01-12",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": false,
+    "lat": 50.3609,
+    "lng": -4.1283
+  },
+  {
+    "id": "heritage-surfacing-cambridge",
+    "name": "Heritage Surfacing",
+    "city": "Cambridge",
+    "region": "East of England",
+    "postcode": "CB1 3EL",
+    "phone": "07700 900652",
+    "email": "enquiries+heritage-surfacing-cambridge@example.com",
+    "website": "https://www.example.com/heritage-surfacing-cambridge",
+    "description": "Family-run team delivering durable, well-drained driveways with a clear written quote and a workmanship guarantee.",
+    "services": [
+      "Concrete Driveways",
+      "Imprinted Concrete",
+      "Gravel Driveways",
+      "Drainage (SuDS)",
+      "Resin Bonded"
+    ],
+    "areas": [
+      "Cambridge",
+      "Cambridge South",
+      "Southampton"
+    ],
+    "established": 2020,
+    "rating": 4,
+    "reviewCount": 19,
+    "reviews": [
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-04-01",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-05-15",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-03-06",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.1769,
+    "lng": 0.0974
+  },
+  {
+    "id": "kingsway-landscapes-norwich",
+    "name": "Kingsway Landscapes",
+    "city": "Norwich",
+    "region": "East of England",
+    "postcode": "NR1 4NA",
+    "phone": "07700 900507",
+    "email": "enquiries+kingsway-landscapes-norwich@example.com",
+    "website": "https://www.example.com/kingsway-landscapes-norwich",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Drainage (SuDS)",
+      "Dropped Kerbs",
+      "Porcelain Paving"
+    ],
+    "areas": [
+      "Norwich",
+      "Norwich East",
+      "Swansea"
+    ],
+    "established": 2009,
+    "rating": 3.9,
+    "reviewCount": 127,
+    "reviews": [
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-11-04",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-11-17",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 5,
+        "date": "2026-01-22",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.6309,
+    "lng": 1.3011
+  },
+  {
+    "id": "crown-driveway-co-chelmsford",
+    "name": "Crown Driveway Co",
+    "city": "Chelmsford",
+    "region": "East of England",
+    "postcode": "CM1 6IL",
+    "phone": "07700 900626",
+    "email": "enquiries+crown-driveway-co-chelmsford@example.com",
+    "website": "https://www.example.com/crown-driveway-co-chelmsford",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Block Paving",
+      "Imprinted Concrete",
+      "Tarmac Driveways",
+      "Dropped Kerbs",
+      "Concrete Driveways",
+      "Resin Bonded"
+    ],
+    "areas": [
+      "Chelmsford",
+      "Chelmsford Greater",
+      "Swansea"
+    ],
+    "established": 2015,
+    "rating": 4.4,
+    "reviewCount": 57,
+    "reviews": [
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-03-18",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 5,
+        "date": "2026-02-06",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-02-12",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.7418,
+    "lng": 0.4547
+  },
+  {
+    "id": "heritage-driveway-co-nottingham",
+    "name": "Heritage Driveway Co",
+    "city": "Nottingham",
+    "region": "East Midlands",
+    "postcode": "NG1 2NQ",
+    "phone": "07700 900940",
+    "email": "enquiries+heritage-driveway-co-nottingha@example.com",
+    "website": "https://www.example.com/heritage-driveway-co-nottingham",
+    "description": "Experienced surfacing contractors handling domestic projects of every size, with free on-site measuring and fixed prices.",
+    "services": [
+      "Resin Bonded",
+      "Cleaning & Sealing",
+      "Dropped Kerbs"
+    ],
+    "areas": [
+      "Nottingham",
+      "Nottingham Greater",
+      "Oxford"
+    ],
+    "established": 2003,
+    "rating": 4.1,
+    "reviewCount": 96,
+    "reviews": [
+      {
+        "author": "D. Ahmed",
+        "rating": 5,
+        "date": "2026-04-13",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-02-06",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-02-12",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.9387,
+    "lng": -1.1351
+  },
+  {
+    "id": "elite-driveway-co-leicester",
+    "name": "Elite Driveway Co",
+    "city": "Leicester",
+    "region": "East Midlands",
+    "postcode": "LE1 3ZG",
+    "phone": "07700 900692",
+    "email": "enquiries+elite-driveway-co-leicester@example.com",
+    "website": "https://www.example.com/elite-driveway-co-leicester",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Tarmac Driveways",
+      "Drainage (SuDS)",
+      "Patios & Paving",
+      "Concrete Driveways",
+      "Imprinted Concrete"
+    ],
+    "areas": [
+      "Leicester",
+      "Leicester West",
+      "Sheffield"
+    ],
+    "established": 2021,
+    "rating": 4.9,
+    "reviewCount": 34,
+    "reviews": [
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-06-18",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-04-06",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-06-08",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": false,
+    "freeQuote": true,
+    "lat": 52.6484,
+    "lng": -1.1247
+  },
+  {
+    "id": "heritage-landscapes-birmingham",
+    "name": "Heritage Landscapes",
+    "city": "Birmingham",
+    "region": "West Midlands",
+    "postcode": "B1 7AV",
+    "phone": "07700 900129",
+    "email": "enquiries+heritage-landscapes-birmingham@example.com",
+    "website": "https://www.example.com/heritage-landscapes-birmingham",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Resin Bound",
+      "Concrete Driveways",
+      "Patios & Paving",
+      "Drainage (SuDS)",
+      "Cleaning & Sealing"
+    ],
+    "areas": [
+      "Birmingham",
+      "Birmingham Greater",
+      "Coventry"
+    ],
+    "established": 1995,
+    "rating": 5,
+    "reviewCount": 136,
+    "reviews": [
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-08-17",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-02-22",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-04-27",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.492,
+    "lng": -1.9134
+  },
+  {
+    "id": "highland-surfacing-coventry",
+    "name": "Highland Surfacing",
+    "city": "Coventry",
+    "region": "West Midlands",
+    "postcode": "CV1 3KA",
+    "phone": "07700 900332",
+    "email": "enquiries+highland-surfacing-coventry@example.com",
+    "website": "https://www.example.com/highland-surfacing-coventry",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Concrete Driveways",
+      "Dropped Kerbs",
+      "Porcelain Paving"
+    ],
+    "areas": [
+      "Coventry",
+      "Coventry South",
+      "Edinburgh"
+    ],
+    "established": 2016,
+    "rating": 4.8,
+    "reviewCount": 105,
+    "reviews": [
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-10-01",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-01-18",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-05-18",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": false,
+    "freeQuote": true,
+    "lat": 52.4003,
+    "lng": -1.4969
+  },
+  {
+    "id": "prime-groundworks-manchester",
+    "name": "Prime Groundworks",
+    "city": "Manchester",
+    "region": "North West",
+    "postcode": "M1 3UY",
+    "phone": "07700 900501",
+    "email": "enquiries+prime-groundworks-manchester@example.com",
+    "website": "https://www.example.com/prime-groundworks-manchester",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Porcelain Paving",
+      "Tarmac Driveways",
+      "Resin Bound",
+      "Drainage (SuDS)",
+      "Dropped Kerbs"
+    ],
+    "areas": [
+      "Manchester",
+      "Manchester East",
+      "Southampton"
+    ],
+    "established": 1994,
+    "rating": 4.7,
+    "reviewCount": 28,
+    "reviews": [
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-09-26",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-04-16",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 5,
+        "date": "2026-08-27",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": false,
+    "freeQuote": true,
+    "lat": 53.4651,
+    "lng": -2.2424
+  },
+  {
+    "id": "kingsway-driveways-liverpool",
+    "name": "Kingsway Driveways",
+    "city": "Liverpool",
+    "region": "North West",
+    "postcode": "L1 9UL",
+    "phone": "07700 900134",
+    "email": "enquiries+kingsway-driveways-liverpool@example.com",
+    "website": "https://www.example.com/kingsway-driveways-liverpool",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Tarmac Driveways",
+      "Drainage (SuDS)",
+      "Resin Bound",
+      "Resin Bonded",
+      "Concrete Driveways"
+    ],
+    "areas": [
+      "Liverpool",
+      "Liverpool Central",
+      "Belfast"
+    ],
+    "established": 1996,
+    "rating": 4.8,
+    "reviewCount": 37,
+    "reviews": [
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-04-09",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 5,
+        "date": "2026-01-23",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-10-13",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.4041,
+    "lng": -3.0003
+  },
+  {
+    "id": "ironbridge-driveway-co-preston",
+    "name": "Ironbridge Driveway Co",
+    "city": "Preston",
+    "region": "North West",
+    "postcode": "PR1 5UD",
+    "phone": "07700 900664",
+    "email": "enquiries+ironbridge-driveway-co-preston@example.com",
+    "website": "https://www.example.com/ironbridge-driveway-co-preston",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Block Paving",
+      "Porcelain Paving",
+      "Concrete Driveways"
+    ],
+    "areas": [
+      "Preston",
+      "Preston East",
+      "Swansea"
+    ],
+    "established": 2001,
+    "rating": 4,
+    "reviewCount": 41,
+    "reviews": [
+      {
+        "author": "K. Murray",
+        "rating": 5,
+        "date": "2026-06-17",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-11-21",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-06-21",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.7719,
+    "lng": -2.7182
+  },
+  {
+    "id": "willow-groundworks-newcastle-upon-tyne",
+    "name": "Willow Groundworks",
+    "city": "Newcastle upon Tyne",
+    "region": "North East",
+    "postcode": "NE1 1ZY",
+    "phone": "07700 900208",
+    "email": "enquiries+willow-groundworks-newcastle-u@example.com",
+    "website": "https://www.example.com/willow-groundworks-newcastle-upon-tyne",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Tarmac Driveways",
+      "Concrete Driveways",
+      "Block Paving"
+    ],
+    "areas": [
+      "Newcastle upon Tyne",
+      "Newcastle upon Tyne North",
+      "Belfast"
+    ],
+    "established": 2011,
+    "rating": 4.7,
+    "reviewCount": 93,
+    "reviews": [
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-05-11",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-03-15",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-06-16",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 54.957,
+    "lng": -1.5953
+  },
+  {
+    "id": "heritage-surfacing-sunderland",
+    "name": "Heritage Surfacing",
+    "city": "Sunderland",
+    "region": "North East",
+    "postcode": "SR1 3ZP",
+    "phone": "07700 900777",
+    "email": "enquiries+heritage-surfacing-sunderland@example.com",
+    "website": "https://www.example.com/heritage-surfacing-sunderland",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Tarmac Driveways",
+      "Gravel Driveways",
+      "Concrete Driveways",
+      "Drainage (SuDS)",
+      "Resin Bonded"
+    ],
+    "areas": [
+      "Sunderland",
+      "Sunderland Surrounding Villages",
+      "Belfast"
+    ],
+    "established": 2014,
+    "rating": 4.2,
+    "reviewCount": 52,
+    "reviews": [
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-03-16",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-02-22",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-09-20",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": false,
+    "lat": 54.8862,
+    "lng": -1.3696
+  },
+  {
+    "id": "beacon-driveway-co-leeds",
+    "name": "Beacon Driveway Co",
+    "city": "Leeds",
+    "region": "Yorkshire",
+    "postcode": "LS1 3LK",
+    "phone": "07700 900178",
+    "email": "enquiries+beacon-driveway-co-leeds@example.com",
+    "website": "https://www.example.com/beacon-driveway-co-leeds",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Tarmac Driveways",
+      "Dropped Kerbs",
+      "Porcelain Paving",
+      "Concrete Driveways",
+      "Drainage (SuDS)"
+    ],
+    "areas": [
+      "Leeds",
+      "Leeds North",
+      "Preston"
+    ],
+    "established": 1999,
+    "rating": 4,
+    "reviewCount": 106,
+    "reviews": [
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-02-02",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-05-10",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-06-22",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.7984,
+    "lng": -1.5252
+  },
+  {
+    "id": "harbour-hardscapes-sheffield",
+    "name": "Harbour Hardscapes",
+    "city": "Sheffield",
+    "region": "Yorkshire",
+    "postcode": "S1 1KQ",
+    "phone": "07700 900636",
+    "email": "enquiries+harbour-hardscapes-sheffield@example.com",
+    "website": "https://www.example.com/harbour-hardscapes-sheffield",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Resin Bound",
+      "Resin Bonded",
+      "Patios & Paving"
+    ],
+    "areas": [
+      "Sheffield",
+      "Sheffield North",
+      "Belfast"
+    ],
+    "established": 2001,
+    "rating": 4.1,
+    "reviewCount": 105,
+    "reviews": [
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-08-28",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-06-08",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 5,
+        "date": "2026-01-17",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.3577,
+    "lng": -1.4629
+  },
+  {
+    "id": "meridian-groundworks-york",
+    "name": "Meridian Groundworks",
+    "city": "York",
+    "region": "Yorkshire",
+    "postcode": "YO1 6MI",
+    "phone": "07700 900460",
+    "email": "enquiries+meridian-groundworks-york@example.com",
+    "website": "https://www.example.com/meridian-groundworks-york",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Porcelain Paving",
+      "Drainage (SuDS)",
+      "Patios & Paving",
+      "Imprinted Concrete",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "York",
+      "York East",
+      "Croydon"
+    ],
+    "established": 1994,
+    "rating": 4.6,
+    "reviewCount": 6,
+    "reviews": [
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-09-18",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 5,
+        "date": "2026-09-08",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-09-26",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.947,
+    "lng": -1.0751
+  },
+  {
+    "id": "heritage-paving-glasgow",
+    "name": "Heritage Paving",
+    "city": "Glasgow",
+    "region": "Scotland",
+    "postcode": "G1 6OT",
+    "phone": "07700 900671",
+    "email": "enquiries+heritage-paving-glasgow@example.com",
+    "website": "https://www.example.com/heritage-paving-glasgow",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Resin Bonded",
+      "Patios & Paving",
+      "Porcelain Paving",
+      "Gravel Driveways"
+    ],
+    "areas": [
+      "Glasgow",
+      "Glasgow Central",
+      "Bristol"
+    ],
+    "established": 2005,
+    "rating": 4.7,
+    "reviewCount": 45,
+    "reviews": [
+      {
+        "author": "S. Williams",
+        "rating": 5,
+        "date": "2026-05-04",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-04-27",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-04-26",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": false,
+    "lat": 55.8526,
+    "lng": -4.2267
+  },
+  {
+    "id": "elite-driveway-co-edinburgh",
+    "name": "Elite Driveway Co",
+    "city": "Edinburgh",
+    "region": "Scotland",
+    "postcode": "EH1 7AQ",
+    "phone": "07700 900251",
+    "email": "enquiries+elite-driveway-co-edinburgh@example.com",
+    "website": "https://www.example.com/elite-driveway-co-edinburgh",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Concrete Driveways",
+      "Dropped Kerbs",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Edinburgh",
+      "Edinburgh West",
+      "Chelmsford"
+    ],
+    "established": 1994,
+    "rating": 5,
+    "reviewCount": 8,
+    "reviews": [
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-10-23",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-10-03",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-11-14",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 55.9402,
+    "lng": -3.2063
+  },
+  {
+    "id": "kingsway-driveways-aberdeen",
+    "name": "Kingsway Driveways",
+    "city": "Aberdeen",
+    "region": "Scotland",
+    "postcode": "AB10 4BS",
+    "phone": "07700 900435",
+    "email": "enquiries+kingsway-driveways-aberdeen@example.com",
+    "website": "https://www.example.com/kingsway-driveways-aberdeen",
+    "description": "Family-run team delivering durable, well-drained driveways with a clear written quote and a workmanship guarantee.",
+    "services": [
+      "Dropped Kerbs",
+      "Imprinted Concrete",
+      "Resin Bound",
+      "Patios & Paving",
+      "Gravel Driveways",
+      "Concrete Driveways"
+    ],
+    "areas": [
+      "Aberdeen",
+      "Aberdeen Central"
+    ],
+    "established": 2016,
+    "rating": 3.9,
+    "reviewCount": 137,
+    "reviews": [
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-05-15",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-07-01",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-08-08",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": false,
+    "freeQuote": true,
+    "lat": 57.1479,
+    "lng": -2.0783
+  },
+  {
+    "id": "harbour-paving-and-drives-cardiff",
+    "name": "Harbour Paving & Drives",
+    "city": "Cardiff",
+    "region": "Wales",
+    "postcode": "CF10 3PO",
+    "phone": "07700 900853",
+    "email": "enquiries+harbour-paving-and-drives-card@example.com",
+    "website": "https://www.example.com/harbour-paving-and-drives-cardiff",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Cleaning & Sealing",
+      "Drainage (SuDS)",
+      "Gravel Driveways"
+    ],
+    "areas": [
+      "Cardiff",
+      "Cardiff Central",
+      "Aberdeen"
+    ],
+    "established": 1994,
+    "rating": 4.2,
+    "reviewCount": 79,
+    "reviews": [
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-07-01",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-01-13",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-03-27",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.4706,
+    "lng": -3.1615
+  },
+  {
+    "id": "stonegate-landscapes-swansea",
+    "name": "Stonegate Landscapes",
+    "city": "Swansea",
+    "region": "Wales",
+    "postcode": "SA1 2WX",
+    "phone": "07700 900201",
+    "email": "enquiries+stonegate-landscapes-swansea@example.com",
+    "website": "https://www.example.com/stonegate-landscapes-swansea",
+    "description": "Experienced surfacing contractors handling domestic projects of every size, with free on-site measuring and fixed prices.",
+    "services": [
+      "Patios & Paving",
+      "Dropped Kerbs",
+      "Resin Bound",
+      "Gravel Driveways",
+      "Concrete Driveways"
+    ],
+    "areas": [
+      "Swansea",
+      "Swansea North",
+      "London"
+    ],
+    "established": 2004,
+    "rating": 0,
+    "reviewCount": 0,
+    "reviews": [],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.6351,
+    "lng": -3.9647
+  },
+  {
+    "id": "meridian-hardscapes-belfast",
+    "name": "Meridian Hardscapes",
+    "city": "Belfast",
+    "region": "Northern Ireland",
+    "postcode": "BT1 6OV",
+    "phone": "07700 900919",
+    "email": "enquiries+meridian-hardscapes-belfast@example.com",
+    "website": "https://www.example.com/meridian-hardscapes-belfast",
+    "description": "Family-run team delivering durable, well-drained driveways with a clear written quote and a workmanship guarantee.",
+    "services": [
+      "Dropped Kerbs",
+      "Resin Bonded",
+      "Block Paving",
+      "Drainage (SuDS)",
+      "Imprinted Concrete"
+    ],
+    "areas": [
+      "Belfast",
+      "Belfast Central",
+      "Edinburgh"
+    ],
+    "established": 2010,
+    "rating": 5,
+    "reviewCount": 30,
+    "reviews": [
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-08-19",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 5,
+        "date": "2026-03-26",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-03-02",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 54.6212,
+    "lng": -5.905
+  },
+  {
+    "id": "ironbridge-hardscapes-london",
+    "name": "Ironbridge Hardscapes",
+    "city": "London",
+    "region": "London",
+    "postcode": "SW1A 7HQ",
+    "phone": "07700 900215",
+    "email": "enquiries+ironbridge-hardscapes-london@example.com",
+    "website": "https://www.example.com/ironbridge-hardscapes-london",
+    "description": "Family-run team delivering durable, well-drained driveways with a clear written quote and a workmanship guarantee.",
+    "services": [
+      "Porcelain Paving",
+      "Imprinted Concrete",
+      "Block Paving",
+      "Patios & Paving"
+    ],
+    "areas": [
+      "London",
+      "London West",
+      "Reading"
+    ],
+    "established": 2001,
+    "rating": 4.9,
+    "reviewCount": 94,
+    "reviews": [
+      {
+        "author": "A. Patel",
+        "rating": 5,
+        "date": "2026-07-25",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-04-20",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-04-18",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.515,
+    "lng": -0.1205
+  },
+  {
+    "id": "heritage-hardscapes-croydon",
+    "name": "Heritage Hardscapes",
+    "city": "Croydon",
+    "region": "London",
+    "postcode": "CR0 9WI",
+    "phone": "07700 900599",
+    "email": "enquiries+heritage-hardscapes-croydon@example.com",
+    "website": "https://www.example.com/heritage-hardscapes-croydon",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Gravel Driveways",
+      "Dropped Kerbs",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Croydon",
+      "Croydon South",
+      "Exeter"
+    ],
+    "established": 2014,
+    "rating": 4.5,
+    "reviewCount": 21,
+    "reviews": [
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-11-20",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-04-13",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-08-16",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.3612,
+    "lng": -0.0888
+  },
+  {
+    "id": "oakfield-surfacing-brighton",
+    "name": "Oakfield Surfacing",
+    "city": "Brighton",
+    "region": "South East",
+    "postcode": "BN1 8KZ",
+    "phone": "07700 900927",
+    "email": "enquiries+oakfield-surfacing-brighton@example.com",
+    "website": "https://www.example.com/oakfield-surfacing-brighton",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Cleaning & Sealing",
+      "Tarmac Driveways",
+      "Patios & Paving",
+      "Gravel Driveways"
+    ],
+    "areas": [
+      "Brighton",
+      "Brighton Central",
+      "Chelmsford"
+    ],
+    "established": 2008,
+    "rating": 4,
+    "reviewCount": 134,
+    "reviews": [
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-01-12",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-05-06",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-10-27",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": false,
+    "lat": 50.8201,
+    "lng": -0.1287
+  },
+  {
+    "id": "prime-paving-southampton",
+    "name": "Prime Paving",
+    "city": "Southampton",
+    "region": "South East",
+    "postcode": "SO14 3AW",
+    "phone": "07700 900488",
+    "email": "enquiries+prime-paving-southampton@example.com",
+    "website": "https://www.example.com/prime-paving-southampton",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Resin Bound",
+      "Imprinted Concrete",
+      "Drainage (SuDS)",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Southampton",
+      "Southampton Surrounding Villages",
+      "Coventry"
+    ],
+    "established": 1997,
+    "rating": 4.2,
+    "reviewCount": 57,
+    "reviews": [
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-08-24",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-04-08",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-09-12",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 50.8924,
+    "lng": -1.387
+  },
+  {
+    "id": "riverside-driveways-reading",
+    "name": "Riverside Driveways",
+    "city": "Reading",
+    "region": "South East",
+    "postcode": "RG1 3UP",
+    "phone": "07700 900250",
+    "email": "enquiries+riverside-driveways-reading@example.com",
+    "website": "https://www.example.com/riverside-driveways-reading",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Porcelain Paving",
+      "Resin Bound",
+      "Drainage (SuDS)"
+    ],
+    "areas": [
+      "Reading",
+      "Reading South",
+      "Oxford"
+    ],
+    "established": 2012,
+    "rating": 4,
+    "reviewCount": 135,
+    "reviews": [
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-10-22",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-10-20",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 5,
+        "date": "2026-10-17",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.4478,
+    "lng": -0.951
+  },
+  {
+    "id": "harbour-paving-oxford",
+    "name": "Harbour Paving",
+    "city": "Oxford",
+    "region": "South East",
+    "postcode": "OX1 8WE",
+    "phone": "07700 900835",
+    "email": "enquiries+harbour-paving-oxford@example.com",
+    "website": "https://www.example.com/harbour-paving-oxford",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Cleaning & Sealing",
+      "Dropped Kerbs",
+      "Gravel Driveways",
+      "Drainage (SuDS)"
+    ],
+    "areas": [
+      "Oxford",
+      "Oxford North",
+      "Manchester"
+    ],
+    "established": 2001,
+    "rating": 4.3,
+    "reviewCount": 27,
+    "reviews": [
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-09-14",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 5,
+        "date": "2026-08-10",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-02-09",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.733,
+    "lng": -1.2571
+  },
+  {
+    "id": "granite-surfacing-bristol",
+    "name": "Granite Surfacing",
+    "city": "Bristol",
+    "region": "South West",
+    "postcode": "BS1 9YZ",
+    "phone": "07700 900782",
+    "email": "enquiries+granite-surfacing-bristol@example.com",
+    "website": "https://www.example.com/granite-surfacing-bristol",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Imprinted Concrete",
+      "Resin Bonded",
+      "Dropped Kerbs",
+      "Gravel Driveways",
+      "Block Paving",
+      "Drainage (SuDS)"
+    ],
+    "areas": [
+      "Bristol",
+      "Bristol Surrounding Villages",
+      "Sheffield"
+    ],
+    "established": 2015,
+    "rating": 3.9,
+    "reviewCount": 126,
+    "reviews": [
+      {
+        "author": "H. Singh",
+        "rating": 5,
+        "date": "2026-03-18",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-08-25",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-11-15",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.4734,
+    "lng": -2.6018
+  },
+  {
+    "id": "stonegate-paving-and-drives-exeter",
+    "name": "Stonegate Paving & Drives",
+    "city": "Exeter",
+    "region": "South West",
+    "postcode": "EX1 5KH",
+    "phone": "07700 900537",
+    "email": "enquiries+stonegate-paving-and-drives-ex@example.com",
+    "website": "https://www.example.com/stonegate-paving-and-drives-exeter",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Drainage (SuDS)",
+      "Porcelain Paving",
+      "Gravel Driveways"
+    ],
+    "areas": [
+      "Exeter",
+      "Exeter East",
+      "Southampton"
+    ],
+    "established": 2009,
+    "rating": 3.9,
+    "reviewCount": 68,
+    "reviews": [
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-11-13",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-06-20",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-05-11",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 50.7144,
+    "lng": -3.5209
+  },
+  {
+    "id": "riverside-surfacing-plymouth",
+    "name": "Riverside Surfacing",
+    "city": "Plymouth",
+    "region": "South West",
+    "postcode": "PL1 7PQ",
+    "phone": "07700 900395",
+    "email": "enquiries+riverside-surfacing-plymouth@example.com",
+    "website": "https://www.example.com/riverside-surfacing-plymouth",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Drainage (SuDS)",
+      "Porcelain Paving",
+      "Resin Bonded",
+      "Resin Bound",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Plymouth",
+      "Plymouth East",
+      "Newcastle upon Tyne"
+    ],
+    "established": 2004,
+    "rating": 4.9,
+    "reviewCount": 16,
+    "reviews": [
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-08-08",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-05-06",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-11-26",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 50.3595,
+    "lng": -4.1465
+  },
+  {
+    "id": "granite-paving-and-drives-cambridge",
+    "name": "Granite Paving & Drives",
+    "city": "Cambridge",
+    "region": "East of England",
+    "postcode": "CB1 2RG",
+    "phone": "07700 900968",
+    "email": "enquiries+granite-paving-and-drives-camb@example.com",
+    "website": "https://www.example.com/granite-paving-and-drives-cambridge",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Gravel Driveways",
+      "Drainage (SuDS)",
+      "Patios & Paving",
+      "Resin Bonded"
+    ],
+    "areas": [
+      "Cambridge",
+      "Cambridge Surrounding Villages",
+      "Liverpool"
+    ],
+    "established": 2016,
+    "rating": 4,
+    "reviewCount": 55,
+    "reviews": [
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-04-18",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-07-16",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-02-06",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": false,
+    "lat": 52.2038,
+    "lng": 0.0993
+  },
+  {
+    "id": "willow-driveway-co-norwich",
+    "name": "Willow Driveway Co",
+    "city": "Norwich",
+    "region": "East of England",
+    "postcode": "NR1 1MA",
+    "phone": "07700 900709",
+    "email": "enquiries+willow-driveway-co-norwich@example.com",
+    "website": "https://www.example.com/willow-driveway-co-norwich",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Porcelain Paving",
+      "Gravel Driveways",
+      "Block Paving",
+      "Concrete Driveways",
+      "Dropped Kerbs",
+      "Imprinted Concrete"
+    ],
+    "areas": [
+      "Norwich",
+      "Norwich Central",
+      "Oxford"
+    ],
+    "established": 2014,
+    "rating": 4.4,
+    "reviewCount": 135,
+    "reviews": [
+      {
+        "author": "A. Patel",
+        "rating": 4,
+        "date": "2026-10-16",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-06-23",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 5,
+        "date": "2026-06-13",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": false,
+    "lat": 52.6293,
+    "lng": 1.2979
+  },
+  {
+    "id": "meridian-groundworks-chelmsford",
+    "name": "Meridian Groundworks",
+    "city": "Chelmsford",
+    "region": "East of England",
+    "postcode": "CM1 6VO",
+    "phone": "07700 900277",
+    "email": "enquiries+meridian-groundworks-chelmsfor@example.com",
+    "website": "https://www.example.com/meridian-groundworks-chelmsford",
+    "description": "Experienced surfacing contractors handling domestic projects of every size, with free on-site measuring and fixed prices.",
+    "services": [
+      "Tarmac Driveways",
+      "Imprinted Concrete",
+      "Patios & Paving",
+      "Cleaning & Sealing",
+      "Concrete Driveways",
+      "Block Paving"
+    ],
+    "areas": [
+      "Chelmsford",
+      "Chelmsford South",
+      "London"
+    ],
+    "established": 2019,
+    "rating": 3.9,
+    "reviewCount": 60,
+    "reviews": [
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-10-20",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 5,
+        "date": "2026-04-05",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-01-09",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 51.7389,
+    "lng": 0.4943
+  },
+  {
+    "id": "heritage-hardscapes-nottingham",
+    "name": "Heritage Hardscapes",
+    "city": "Nottingham",
+    "region": "East Midlands",
+    "postcode": "NG1 2XM",
+    "phone": "07700 900538",
+    "email": "enquiries+heritage-hardscapes-nottingham@example.com",
+    "website": "https://www.example.com/heritage-hardscapes-nottingham",
+    "description": "Specialists in premium surfaces, from sub-base preparation through to finishing, with tidy sites and clear communication.",
+    "services": [
+      "Concrete Driveways",
+      "Gravel Driveways",
+      "Block Paving",
+      "Tarmac Driveways",
+      "Drainage (SuDS)",
+      "Imprinted Concrete"
+    ],
+    "areas": [
+      "Nottingham",
+      "Nottingham East",
+      "Croydon"
+    ],
+    "established": 2005,
+    "rating": 5,
+    "reviewCount": 11,
+    "reviews": [
+      {
+        "author": "D. Ahmed",
+        "rating": 5,
+        "date": "2026-02-28",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-03-06",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      },
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-09-06",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.9689,
+    "lng": -1.1326
+  },
+  {
+    "id": "riverside-paving-leicester",
+    "name": "Riverside Paving",
+    "city": "Leicester",
+    "region": "East Midlands",
+    "postcode": "LE1 9XO",
+    "phone": "07700 900797",
+    "email": "enquiries+riverside-paving-leicester@example.com",
+    "website": "https://www.example.com/riverside-paving-leicester",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Imprinted Concrete",
+      "Porcelain Paving",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Leicester",
+      "Leicester North",
+      "York"
+    ],
+    "established": 2011,
+    "rating": 0,
+    "reviewCount": 0,
+    "reviews": [],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.6552,
+    "lng": -1.1469
+  },
+  {
+    "id": "harbour-driveway-co-birmingham",
+    "name": "Harbour Driveway Co",
+    "city": "Birmingham",
+    "region": "West Midlands",
+    "postcode": "B1 3YQ",
+    "phone": "07700 900472",
+    "email": "enquiries+harbour-driveway-co-birmingham@example.com",
+    "website": "https://www.example.com/harbour-driveway-co-birmingham",
+    "description": "Accredited installers offering design advice, SuDS-compliant drainage options and an aftercare cleaning and sealing service.",
+    "services": [
+      "Imprinted Concrete",
+      "Resin Bound",
+      "Gravel Driveways"
+    ],
+    "areas": [
+      "Birmingham",
+      "Birmingham North",
+      "Croydon"
+    ],
+    "established": 2008,
+    "rating": 4.6,
+    "reviewCount": 64,
+    "reviews": [
+      {
+        "author": "S. Williams",
+        "rating": 4,
+        "date": "2026-03-24",
+        "text": "Good quality work, though it ran two days over the original schedule."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-06-10",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "K. Murray",
+        "rating": 4,
+        "date": "2026-10-11",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 52.4588,
+    "lng": -1.8771
+  },
+  {
+    "id": "ironbridge-driveway-co-coventry",
+    "name": "Ironbridge Driveway Co",
+    "city": "Coventry",
+    "region": "West Midlands",
+    "postcode": "CV1 7OW",
+    "phone": "07700 900647",
+    "email": "enquiries+ironbridge-driveway-co-coventr@example.com",
+    "website": "https://www.example.com/ironbridge-driveway-co-coventry",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Porcelain Paving",
+      "Resin Bonded",
+      "Imprinted Concrete",
+      "Block Paving",
+      "Tarmac Driveways"
+    ],
+    "areas": [
+      "Coventry",
+      "Coventry South",
+      "Norwich"
+    ],
+    "established": 2005,
+    "rating": 4.5,
+    "reviewCount": 95,
+    "reviews": [
+      {
+        "author": "L. O'Connor",
+        "rating": 5,
+        "date": "2026-11-25",
+        "text": "The team were professional and the drainage has worked well through heavy rain."
+      },
+      {
+        "author": "D. Ahmed",
+        "rating": 4,
+        "date": "2026-04-06",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "R. Clarke",
+        "rating": 5,
+        "date": "2026-06-16",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      }
+    ],
+    "verified": false,
+    "featured": false,
+    "insured": false,
+    "freeQuote": true,
+    "lat": 52.4036,
+    "lng": -1.5144
+  },
+  {
+    "id": "ironbridge-paving-and-drives-manchester",
+    "name": "Ironbridge Paving & Drives",
+    "city": "Manchester",
+    "region": "North West",
+    "postcode": "M1 9GB",
+    "phone": "07700 900249",
+    "email": "enquiries+ironbridge-paving-and-drives-m@example.com",
+    "website": "https://www.example.com/ironbridge-paving-and-drives-manchester",
+    "description": "Local installers focused on long-lasting driveways and patios, using quality materials and proper drainage planning.",
+    "services": [
+      "Block Paving",
+      "Patios & Paving",
+      "Tarmac Driveways",
+      "Resin Bound",
+      "Imprinted Concrete",
+      "Cleaning & Sealing"
+    ],
+    "areas": [
+      "Manchester",
+      "Manchester Surrounding Villages",
+      "Chelmsford"
+    ],
+    "established": 2012,
+    "rating": 4.1,
+    "reviewCount": 15,
+    "reviews": [
+      {
+        "author": "H. Singh",
+        "rating": 4,
+        "date": "2026-11-04",
+        "text": "Happy with the result. Would have liked a little more notice before starting."
+      },
+      {
+        "author": "E. Bennett",
+        "rating": 5,
+        "date": "2026-03-11",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "A. Patel",
+        "rating": 5,
+        "date": "2026-11-27",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.4814,
+    "lng": -2.2303
+  },
+  {
+    "id": "kingsway-landscapes-liverpool",
+    "name": "Kingsway Landscapes",
+    "city": "Liverpool",
+    "region": "North West",
+    "postcode": "L1 7FW",
+    "phone": "07700 900333",
+    "email": "enquiries+kingsway-landscapes-liverpool@example.com",
+    "website": "https://www.example.com/kingsway-landscapes-liverpool",
+    "description": "Family-run team delivering durable, well-drained driveways with a clear written quote and a workmanship guarantee.",
+    "services": [
+      "Patios & Paving",
+      "Tarmac Driveways",
+      "Imprinted Concrete",
+      "Dropped Kerbs"
+    ],
+    "areas": [
+      "Liverpool",
+      "Liverpool Central",
+      "York"
+    ],
+    "established": 1999,
+    "rating": 4.4,
+    "reviewCount": 11,
+    "reviews": [
+      {
+        "author": "J. Thompson",
+        "rating": 5,
+        "date": "2026-04-17",
+        "text": "Excellent patio and path. Very tidy and helpful with design choices."
+      },
+      {
+        "author": "S. Williams",
+        "rating": 5,
+        "date": "2026-07-17",
+        "text": "Brilliant job on our new drive. Turned up on time and left everything spotless."
+      },
+      {
+        "author": "M. Evans",
+        "rating": 5,
+        "date": "2026-03-08",
+        "text": "Fair price and neat finish. Communication was clear from quote to completion."
+      }
+    ],
+    "verified": true,
+    "featured": false,
+    "insured": true,
+    "freeQuote": true,
+    "lat": 53.424,
+    "lng": -3.0002
+  }
+]

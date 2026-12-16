@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>List your driveway or paving business | UK Driveway &amp; Paving Directory</title>
+<meta name="description" content="Submit your driveway or paving company to the UK directory and reach homeowners looking for installers.">
+<link rel="canonical" href="add-business.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main" class="wrap" style="padding-top:28px">
+  <h1>List your business</h1>
+  <p class="muted prose">Tell us about your company. We review every submission before it goes live.</p>
+  <form id="biz-form" class="card prose" novalidate>
+    <div class="hp"><label>Leave blank<input name="_hp" tabindex="-1" autocomplete="off"></label></div>
+    <div class="field"><label for="name">Business name</label><input id="name" name="name" autocomplete="organization"><div class="err" data-err="name"></div></div>
+    <div class="field"><label for="city">Town or city</label><input id="city" name="city" autocomplete="address-level2"><div class="err" data-err="city"></div></div>
+    <div class="field"><label for="region">Region</label><select id="region" name="region"></select><div class="err" data-err="region"></div></div>
+    <div class="field"><label for="postcode">Postcode</label><input id="postcode" name="postcode" autocomplete="postal-code"><div class="err" data-err="postcode"></div></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><div class="err" data-err="email"></div></div>
+    <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"><div class="err" data-err="phone"></div></div>
+    <div class="field"><label for="website">Website (optional)</label><input id="website" name="website" type="url" placeholder="https://"><div class="err" data-err="website"></div></div>
+    <div class="field"><label>Services offered</label><div class="checks" id="svc-checks"></div><div class="err" data-err="services"></div></div>
+    <div class="field"><label for="description">About your business</label><textarea id="description" name="description"></textarea><div class="err" data-err="description"></div></div>
+    <div class="field"><label class="checks" style="display:flex;gap:8px;font-weight:500"><input type="checkbox" name="agree" style="width:auto"> I am authorised to list this business and the details are accurate.</label><div class="err" data-err="agree"></div></div>
+    <button class="btn accent" type="submit">Submit listing</button>
+    <div class="notice form-status" role="status" aria-live="polite">Submissions are reviewed before publication.</div>
+  </form>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js" defer></script>
+<script src="js/lib.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/add-business.js" defer></script>
+</body>
+</html>
