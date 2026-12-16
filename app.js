@@ -67,7 +67,7 @@
   var cache = null;
   function loadData() {
     if (cache) return cache;
-    cache = fetch("data/contractors.json").then(function (r) {
+    cache = fetch("contractors.json").then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
     });
